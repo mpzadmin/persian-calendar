@@ -1,5 +1,7 @@
 # persian-calendar
 
+[![crates.io](https://img.shields.io/crates/v/persian-calendar.svg)](https://crates.io/crates/persian-calendar)
+[![docs.rs](https://img.shields.io/docsrs/persian-calendar)](https://docs.rs/persian-calendar)
 [![CI](https://github.com/mpzadmin/persian-calendar/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mpzadmin/persian-calendar/actions/workflows/ci.yml)
 [![Rust 1.85+](https://img.shields.io/badge/rust-1.85%2B-blue.svg)](#minimum-rust-version)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
