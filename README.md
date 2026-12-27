@@ -1,5 +1,9 @@
 # persian-calendar
 
+[![CI](https://github.com/mpzadmin/persian-calendar/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mpzadmin/persian-calendar/actions/workflows/ci.yml)
+[![Rust 1.85+](https://img.shields.io/badge/rust-1.85%2B-blue.svg)](#minimum-rust-version)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
+
 Solar Hijri (Persian) dates for Rust: validation, conversion to and from the Gregorian calendar, weekdays, day arithmetic, parsing and formatting.
 
 - Tested for every year from 1206 to 1498 against a transcription of the leap-year table published by Iran's calendar authority
