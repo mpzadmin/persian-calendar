@@ -1,0 +1,13 @@
+[package]
+name = "cross-check"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+icu_calendar = { version = "=2.4.0", default-features = false }
+persian-calendar = { path = ".." }
+
+# Keeps this crate, and its newer minimum Rust version, out of the library.
+[workspace]

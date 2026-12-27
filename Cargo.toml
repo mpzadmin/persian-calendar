@@ -1,0 +1,16 @@
+[package]
+name = "persian-calendar"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Masoud PourZahmatkesh <mpzadmin@gmail.com>"]
+description = "Validated Solar Hijri (Persian) dates with Gregorian conversion, parsing and formatting"
+repository = "https://github.com/mpzadmin/persian-calendar"
+license = "MIT OR Apache-2.0"
+keywords = ["persian", "jalali", "calendar", "date", "iran"]
+categories = ["date-and-time", "internationalization", "no-std"]
+exclude = ["/.github", "/cross-check"]
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
